@@ -303,6 +303,7 @@ QQ交流2群：938231761（无需密码）
 | Open-webui | AI应用 | 友好易用的AI web管理页面 | [项目地址](https://github.com/open-webui/open-webui) | [教程地址](https://post.smzdm.com/p/ard3lrzz/) | ⭐New！ |
 | Chatgpt-on-Wechat | AI应用 | 基于大模型搭建的聊天机器人，同时支持微信公众号、企业微信应用、飞书、钉钉等接入 | [项目地址](https://github.com/zhayujie/chatgpt-on-wechat) | [教程地址](https://post.smzdm.com/p/anme5enp/) | ⭐New！ |
 | Dify | AI应用 | Dify 是一个开源LLM的应用程序开发平台 | [项目地址](https://github.com/langgenius/dify) | [教程地址](https://post.smzdm.com/p/ae59937k/) | ⭐New！ |
+| AI-Panel | AI应用 | 自部署的 AI API 中转站系统：一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，给每个客户发独立密钥和余额，按用量计费，支持充值套餐，Docker 一条命令部署，也支持内网离线包 | [项目地址](https://github.com/ai-dashboad/ai-panel) | [教程地址](https://docs.ai.dtok.io) |  |
 |  |
 
 
